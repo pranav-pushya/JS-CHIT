@@ -1,0 +1,1 @@
+// map fnc is use to transform each fnc of array and it returns a new array with same length

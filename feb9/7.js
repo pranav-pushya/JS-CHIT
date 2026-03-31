@@ -1,0 +1,1 @@
+let person = {name: "Aman",age: 20, city: "Delhi"}

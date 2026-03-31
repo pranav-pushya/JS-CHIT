@@ -1,0 +1,55 @@
+const user1 = {
+    name: "user1",
+    age: 22,
+    sex: "F",
+    branch: "CSE AIML",
+    rollno: 2510992972,
+    percent10: 60,
+    percent: 70,
+    cgpa: 8.2,
+    specialization: "Gaming",
+};
+const user2 = {
+    name: "user2",
+    age: 23,
+    sex: "M",
+    branch: "CSE AIML",
+    rollno: 2510992978,
+    percent10: 90,
+    percent: 80,
+    cgpa: 9.2,
+    specialization: "Gaming",
+};
+const user3 = {
+    name: "user3",
+    age: 22,
+    sex: "F",
+    branch: "CSE AIML",
+    rollno: 2510992972,
+    percent10: 95,
+    percent: 75,
+    cgpa: 8.0,
+    specialization: "AIML",
+};
+const user4 = {
+    name: "user4",
+    age: 21,
+    sex: "M",
+    branch: "CSE AIML",
+    rollno: 2510992972,
+    percent10: 100,
+    percent: 100,
+    cgpa: 10,
+    specialization: "Gaming",
+};
+const user5 = {
+    name: "user5",
+    age: 26,
+    sex: "F",
+    branch: "CSE AIML",
+    rollno: 2510992972,
+    percent10: 50,
+    percent: 50,
+    cgpa: 5,
+    specialization: "AIML",
+};

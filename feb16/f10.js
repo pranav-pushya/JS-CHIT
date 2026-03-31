@@ -1,0 +1,5 @@
+function reverse() {
+    if (condition) {
+        
+    }
+}

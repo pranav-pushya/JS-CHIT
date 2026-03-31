@@ -1,0 +1,5 @@
+var - declare variable with function or global scope and allows re-declaration and  upadates within the same scope.
+
+let - let declare variable with block scope and allowing upadates but not  re-declaration within the same block.
+
+const - declares block scope variables that cannot be assigned after there initioal assignment.
