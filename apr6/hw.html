@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara University</title>
+
+    <style>
+        body {
+            background-color: blue;
+            font-size: 10px;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            width: 500px;
+            border: 2px solid black;
+        }
+
+        h6 {
+            color: red;
+            text-align: center;
+        }
+
+        label {
+            color: red;
+        }
+
+        .row {
+            margin-bottom: 10px;
+        }
+
+        .side {
+            float: right;
+            margin-left: 10px;
+        }
+
+        .side button {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        #output {
+            margin-top: 10px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        #imgBox {
+            display: none;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h6 id="title">Welcome to Chitkara University</h6>
+
+    <!-- Right side -->
+    <div class="side">
+
+        <!-- Image (hidden initially) -->
+        <div id="imgBox">
+            <img src="data:image/png;base64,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" alt="Chitkara">
+        </div>
+
+        <button onclick="okFunction()">OK</button>
+        <button onclick="showFunction()">Show</button>
+        <button onclick="updateFunction()">Update</button>
+    </div>
+
+    <!-- Form -->
+    <div class="row">
+        <label>Name:</label>
+        <input type="text" id="name">
+    </div>
+
+    <div class="row">
+        <label>Class:</label>
+        <input type="text" id="class">
+    </div>
+
+    <div class="row">
+        <label>Email ID:</label>
+        <input type="text" id="email">
+    </div>
+
+    <div class="row">
+        <label>About Chitkara University:</label><br>
+        <textarea id="about">Text</textarea>
+    </div>
+
+    <div id="output"></div>
+
+</div>
+
+<script>
+
+function okFunction() {
+    document.getElementById("output").innerText = "Data Submitted Successfully";
+}
+
+function showFunction() {
+    let name = document.getElementById("name").value;
+    let cls = document.getElementById("class").value;
+    let email = document.getElementById("email").value;
+
+    // Show image
+    document.getElementById("imgBox").style.display = "block";
+
+    // Show data
+    document.getElementById("output").innerHTML =
+        "<b>Name:</b> " + name + "<br>" +
+        "<b>Class:</b> " + cls + "<br>" +
+        "<b>Email:</b> " + email;
+}
+
+function updateFunction() {
+    document.getElementById("title").textContent =
+        "Chitkara University Student Form Updated";
+
+    // Extra: update textarea content
+    document.getElementById("about").value =
+        "Chitkara University is a leading institution.";
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div class="whole">
+    <div class="PP1">
+        <h3>P1: CSE-AI ML</h3>
+        <div class="P1">
+            <p>1st Year</p>
+            <p>2nd Year</p>
+            <p>3rd Year</p>
+            <p>4th Year</p>
+        </div>
+    </div>
+
+    <div class="PP2">
+        <h3>P2: CSE-AIFT</h3>
+        <div class="P2">
+            <p>1st Year</p>
+            <p>2nd Year</p>
+            <p>3rd Year</p>
+            <p>4th Year</p>
+        </div>
+    </div>
+</div>
+
+<button onclick="changeText()">Click Me</button>
+
+<script>
+function changeText(){
+    document.body.style.backgroundColor = "yellow";
+    let p1 = document.getElementsByClassName("P1");
+    for(let i = 0; i < p1.length; i++){
+        p1[i].style.color = "orange";
+    }
+    let allText = document.querySelectorAll(".whole p");
+    for(let i = 0; i < allText.length; i++){
+        allText[i].style.fontFamily = "Algerian, Times New Roman";
+        allText[i].style.fontSize = "30px";
+        allText[i].style.fontWeight = "bold";
+        allText[i].style.fontStyle = "oblique";
+    }
+}
+</script>
+
+</body>
+</html>

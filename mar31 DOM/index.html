@@ -1,0 +1,41 @@
+<!-- 
+dom is the programming interface for web documents it represents the page so that programs can change the document structure style and content . the dom provides a structured representation of the document as a tree of objects and defines methods by which these objects can be accessed and manipulated .
+it represents the page as a treee of objects that js van access and manipulate to change the structure style and content inside the body element 
+with the help of dom api js can perform different operation .
+*it can find and select elements 
+*it can modify text , html content or attributes of element inside the body
+*it can css styles 
+*it can add event listeners that react to user interactions such as clicks ; e-presses or the form submission 
+! there are different js dom api based methods :
+? document.getElementById 
+? document.getElementsByClassName
+? document.getElementsByTagName
+? document.querySelector
+? document.querySelectorAll
+? element.addEventListener
+? document.createElement
+? parentNode.appendChild
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM</title>
+</head>   
+<body>
+    <p id="demo">Hello Master Pranav</p>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText(){
+            document.getElementById("demo").innerText = "Text Changed!";
+            document.body.style.backgroundColor = "lightgreen";
+            document.getElementById("demo").style.color = "orange";
+            document.getElementById("demo").style.fontFamily = "Algerian,Times New Roman";
+            document.getElementById("demo").style.fontSize = "30px";
+            document.getElementById("demo").style.fontWeight = "bold";
+            document.getElementById("demo").style.fontStyle = "oblique";
+            
+        }
+    </script>
+</body>
+</html>
